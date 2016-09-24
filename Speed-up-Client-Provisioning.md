@@ -14,7 +14,7 @@ Before we begin -- a note about BESClient CPU Usage. The BigFix Agent is always 
 
 The easiest way to get started improving client provisioning is to increasing the CPU Usage of your clients for the first couple of hours after they are installed and then back off the CPU Usage after that.
 
-We have provided a fixlet in C3 Power Management [here].(https://github.com/strawgate/C3-Platform-Kickstart/blob/master/Fixlets/Config%20-%20Client%20Setting%20-%20CPU%20Usage%20-%2025%25%20for%2012%20Hours%20then%202%25.bes)
+We have provided a fixlet in C3 Power Management [here](https://github.com/strawgate/C3-Platform-Kickstart/blob/master/Fixlets/Config%20-%20Client%20Setting%20-%20CPU%20Usage%20-%2025%25%20for%2012%20Hours%20then%202%25.bes).
 
 This Fixlet, "Config - Client Setting - CPU Usage - 25% for 12 Hours then 2%" does what it implies -- when actioned against an endpoint it sets the CPU Usage to 25% for 12 Hours and then drops the CPU back to 2% after that 12 hours. If you Dynamically Target against your endpoints (preferably as a master operator) then when new machines come online they will increase their CPU usage automatically.
 
@@ -51,15 +51,15 @@ Relevance: (it > now - 1 * Week and it < now - 1 * Day) of minimum of subscribe 
 
 Now you can use the CPU Usage Fixlets:
 
-#### [Config - Client Setting - CPU Usage - 25%](https://github.com/strawgate/C3-Platform-Kickstart/blob/master/Fixlets/Config%20-%20Client%20Setting%20-%20CPU%20Usage%20-%2025%25.bes)
+#### Fixlet: [Config - Client Setting - CPU Usage - 25%](https://github.com/strawgate/C3-Platform-Kickstart/blob/master/Fixlets/Config%20-%20Client%20Setting%20-%20CPU%20Usage%20-%2025%25.bes)
 
 Dynamically target the, "Client Age - Install to 1 Hour Old" group as a policy action.
 
-1. [Config - Client Setting - CPU Usage - 10%](https://github.com/strawgate/C3-Platform-Kickstart/blob/master/Fixlets/Config%20-%20Client%20Setting%20-%20CPU%20Usage%20-%2010%25.bes)
+#### Fixlet: [Config - Client Setting - CPU Usage - 10%](https://github.com/strawgate/C3-Platform-Kickstart/blob/master/Fixlets/Config%20-%20Client%20Setting%20-%20CPU%20Usage%20-%2010%25.bes)
 
 Dynamically target the, "Client Age - 1 Hour Old to 1 Day Old" group as a policy action.
 
-1. [Config - Client Setting - CPU Usage - 2%](https://github.com/strawgate/C3-Platform-Kickstart/blob/master/Fixlets/Config%20-%20Client%20Setting%20-%20CPU%20Usage%20-%202%25.bes)
+#### Fixlet: [Config - Client Setting - CPU Usage - 2%](https://github.com/strawgate/C3-Platform-Kickstart/blob/master/Fixlets/Config%20-%20Client%20Setting%20-%20CPU%20Usage%20-%202%25.bes)
 
 Dynamically target the, "Client Age - 1 Day Old to 1 Week Old" group as a policy action.
 
