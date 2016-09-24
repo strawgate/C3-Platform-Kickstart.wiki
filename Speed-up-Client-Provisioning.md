@@ -1,7 +1,6 @@
 ## Overview
 
 A common complaint of BigFix administrators is how long it takes for a device to initially check-in or start responding to new actions after installation.
-
 In this guide we'll cover three ways to improve the speed your clients initialize and start reporting.
 
 1. Easy CPU Usage Staggering
@@ -10,7 +9,7 @@ In this guide we'll cover three ways to improve the speed your clients initializ
 
 Before we begin -- a note about BESClient CPU Usage. The BigFix Agent is always limited to a single CPU Core and thus when we talk about percentages of CPU we are talking about percentages of a single CPU core. On a quad core system setting the BigFix Agent to use 40% CPU will result in the BigFix Agent using a maximum of 10% CPU on the system. Don't be afraid to crank up the CPU usage during the initial device provisioning!
 
-### Easy CPU Usage Staggering
+## Easy CPU Usage Staggering
 
 The easiest way to get started improving client provisioning is to increasing the CPU Usage of your clients for the first couple of hours after they are installed and then back off the CPU Usage after that.
 
