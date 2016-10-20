@@ -46,31 +46,46 @@ In this example we will set up three stages and set the CPU usage according to t
 ### Stage One
 Made of computers less than 1 hour old and we will set the CPU usage on those to 25%.
 
-#### Computer Group: Client Age - Install to 1 Hour Old
+#### Content
 
-Relevance: (it > now - 1*hour) of minimum of subscribe times of sites
+> Computer Group: Client Age - Install to 1 Hour Old
 
-#### Fixlet: [Config - Client Setting - CPU Usage - 25%](https://github.com/strawgate/C3-Platform-Kickstart/blob/master/Fixlets/Config%20-%20Client%20Setting%20-%20CPU%20Usage%20-%2025%25.bes)
+> Computer Group Relevance: (it > now - 1*hour) of minimum of subscribe times of sites
 
-Dynamically target the, "Client Age - Install to 1 Hour Old" group as a policy action.
+> Fixlet: [Config - Client Setting - CPU Usage - 25%](https://github.com/strawgate/C3-Platform-Kickstart/blob/master/Fixlets/Config%20-%20Client%20Setting%20-%20CPU%20Usage%20-%2025%25.bes)
+
+#### Action
+
+> Action: Dynamically target the, "Client Age - Install to 1 Hour Old" group as a policy action.
 
 ### Stage Two
 Made of computers more than 1 hour old but less than 1 day old and we will set the CPU usage on those to 10%.
 
-#### Computer Group: Client Age - 1 Hour Old to 1 Day Old
-Relevance: (it > now - 1 * Day and it < now - 1 * Hour) of minimum of subscribe times of sites
+#### Content
 
-#### Fixlet: [Config - Client Setting - CPU Usage - 10%](https://github.com/strawgate/C3-Platform-Kickstart/blob/master/Fixlets/Config%20-%20Client%20Setting%20-%20CPU%20Usage%20-%2010%25.bes)
+> Computer Group: Client Age - 1 Hour Old to 1 Day Old
 
-Dynamically target the, "Client Age - 1 Hour Old to 1 Day Old" group as a policy action.
+> Computer Group Relevance: (it > now - 1 * Day and it < now - 1 * Hour) of minimum of subscribe times of sites
 
-#### Stage Three
+> Fixlet: [Config - Client Setting - CPU Usage - 10%](https://github.com/strawgate/C3-Platform-Kickstart/blob/master/Fixlets/Config%20-%20Client%20Setting%20-%20CPU%20Usage%20-%2010%25.bes)
+
+#### Action
+
+> Action: Dynamically target the, "Client Age - 1 Hour Old to 1 Day Old" group as a policy action.
+
+### Stage Three
 Made of computers more than 1 day old but less than 1 week old and we will set the CPU usage on those to 2% (Default).
 
-#### Computer Group: Client Age - 1 Day Old to 1 Week Old
-Relevance: (it > now - 1 * Week and it < now - 1 * Day) of minimum of subscribe times of sites
+#### Content
 
-#### Fixlet: [Config - Client Setting - CPU Usage - 2%](https://github.com/strawgate/C3-Platform-Kickstart/blob/master/Fixlets/Config%20-%20Client%20Setting%20-%20CPU%20Usage%20-%202%25.bes)
-Dynamically target the, "Client Age - 1 Day Old to 1 Week Old" group as a policy action.
+> Computer Group: Client Age - 1 Day Old to 1 Week Old
+
+> Computer Group Relevance: (it > now - 1 * Week and it < now - 1 * Day) of minimum of subscribe times of sites
+
+> Fixlet: [Config - Client Setting - CPU Usage - 2%](https://github.com/strawgate/C3-Platform-Kickstart/blob/master/Fixlets/Config%20-%20Client%20Setting%20-%20CPU%20Usage%20-%202%25.bes)
+
+#### Action
+
+> Action: Dynamically target the, "Client Age - 1 Day Old to 1 Week Old" group as a policy action.
 
 You can combine this with the ClientSettings.cfg to set the CPU Usage very high and then ramp it down as the client gets older and older.
