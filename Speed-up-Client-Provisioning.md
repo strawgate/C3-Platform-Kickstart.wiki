@@ -9,6 +9,7 @@ In this guide we'll cover three ways to improve the speed your clients initializ
 
 Before we begin -- a note about BESClient CPU Usage. The BigFix Agent is always limited to a single CPU Core and thus when we talk about percentages of CPU we are talking about percentages of a single CPU core. On a quad core system setting the BigFix Agent to use 40% CPU will result in the BigFix Agent using a maximum of 10% CPU on the system. Don't be afraid to crank up the CPU usage during the initial device provisioning!
 
+
 ## Easy CPU Usage Staggering
 
 The easiest way to get started improving client provisioning is to increasing the CPU Usage of your clients for the first couple of hours after they are installed and then back off the CPU Usage after that.
@@ -19,13 +20,17 @@ This Fixlet, "Config - Client Setting - CPU Usage - 25% for 12 Hours then 2%" do
 
 This will speed up your software installations, group memberships, etc after this action hits. That being said, it won't improve anything until the client sees the action. The next part covers how to improve the performance starting at client installation.
 
+
 ## Using clientsettings.cfg
 
 If you include a file, "clientsettings.cfg" next to your client installer (.pkg, .exe) then when the installation runs it will use settings from that clientsettings.CFG file. If we want to increase our client CPU at installation we just need to include a clientsettings.cfg file with the following contents:
 
 _BESClient_Resource_StartupNormalSpeed=1
+
 _BESClient_Resource_SleepIdle=375
+
 _BESClient_Resource_WorkIdle=125
+
 
 ## Granular CPU Usage Staggering
 
